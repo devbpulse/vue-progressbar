@@ -4,7 +4,7 @@
   "description": "A lightweight progress bar for vue",
   "main": "dist/vue-progressbar.js",
   "scripts": {
-    "build": "rollup -c"
+    "build": "node init && rollup -c"
   },
   "repository": {
     "type": "git",
